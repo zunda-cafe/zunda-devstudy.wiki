@@ -11,7 +11,7 @@
 |7|記事更新|/article/{id}/create|フォーム表示|-|form|updateForm|D101|
 |8|||確認表示|POST|confirm|updateConfirm|D102|
 |9|||フォーム再表示|POST|redo|updateRedo|D101|
-|10|||新規作成|POST|-|create|更新ボタン|
+|10|||新規作成|POST|-|create|修正ボタン|
 |11|記事削除|/article/{id}/delete|確認表示|POST|confirm|deleteConfirm|E101|
 |12|||削除|POST|-|delete|削除ボタン|
 |13|ログイン|/login|フォーム表示|-|form|loginForm|A101|
