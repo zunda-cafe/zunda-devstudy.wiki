@@ -8,7 +8,7 @@
 |4|||フォーム再表示|POST|redo|createRedo|C101|
 |5|||新規作成|POST|-|create|投稿ボタン|
 |6|記事参照|/ariticle/{id}|詳細表示|GET|-|read|B102|
-|7|||コメント登録|POST|-|comment|B102|
+|7|||コメント投稿|POST|-|comment|コメント投稿ボタン|
 |8|記事更新|/article/{id}/create|フォーム表示|GET|form|updateForm|D101|
 |9|||確認表示|POST|confirm|updateConfirm|D102|
 |10|||フォーム再表示|POST|redo|updateRedo|D101|
