@@ -5,7 +5,4 @@
 * a{おのこうじ} -> `<a href="">おのこうじ</a>`
 
 ## JavaScriptファイル
-* arg1>arg2.if -> 
-`    if (arg1 > arg2) {
-        
-    }`
+* arg1>arg2.if -> `if (arg1 > arg2) {   }`
