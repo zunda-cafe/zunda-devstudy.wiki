@@ -6,3 +6,6 @@
 
 ## JavaScriptファイル
 * arg1>arg2.if -> `if (arg1 > arg2) {   }`
+* bar.log -> `console.log(bar);`
+* "Koji ONO".var -> `var s = "Koji ONO";`
+* age < 20.not -> `age >= 20`
