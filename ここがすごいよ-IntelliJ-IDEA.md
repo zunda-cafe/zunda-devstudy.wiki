@@ -13,3 +13,9 @@
 ## Javaファイル
 * `psvm` → `public static void main(String[] args) {   }`
 * `fori` → `for (int i = 0; i < ; i++) {    }`
+* `"".var` → `String s = "";`
+* `name.sout` → `System.out.println(name);`
+* `` → ``
+* `` → ``
+* `` → ``
+* `` → ``
