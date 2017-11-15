@@ -9,3 +9,6 @@
 * bar.log → `console.log(bar);`
 * "Koji ONO".var → `var s = "Koji ONO";`
 * age < 20.not → `age >= 20`
+
+## Javaファイル
+* `psvm` → 'public static void main(String[] args) {   }`
