@@ -11,4 +11,4 @@
 * age < 20.not → `age >= 20`
 
 ## Javaファイル
-* `psvm` → 'public static void main(String[] args) {   }`
+* `psvm` → `public static void main(String[] args) {   }`
