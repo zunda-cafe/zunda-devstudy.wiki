@@ -4,4 +4,3 @@ Welcome to the zunda-devstudy wiki!
 * [[URL設計]]
 * [[ここがすごいよ IntelliJ IDEA]]
 * [[Git コマンド逆引き]]
-* [[Zunda-cafe2018年方針]]
